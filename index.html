@@ -1,21 +1,178 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kataji</title>
+<meta name="description" content="Kataji is a small open-source software workspace. We build and publish small, tested tools and algorithm solvers in Python and JavaScript.">
+<title>Kataji — open-source software workspace</title>
 <style>
-body{font-family:system-ui,sans-serif;margin:0;background:#f4f7fb;color:#16324f}
-main{max-width:720px;margin:12vh auto;padding:32px;background:#fff;border:1px solid #dbe6f2;border-radius:16px}
-h1{color:#0b76d1;margin:0 0 12px}
-a{color:#0b76d1}
+:root{--blue:#0b76d1;--ink:#16324f;--muted:#5b7186;--line:#dbe6f2;--bg:#f4f7fb;--card:#fff}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:var(--bg);color:var(--ink);line-height:1.65}
+header{background:var(--blue);color:#fff;padding:56px 20px 44px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header .wrap{padding:0}
+h1{margin:0 0 10px;font-size:2.4rem;line-height:1.15}
+header p{margin:0;max-width:640px;font-size:1.08rem}
+nav{background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+nav a{color:var(--blue);text-decoration:none;font-weight:600}
+main{padding:36px 0 8px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 30px;margin-bottom:22px}
+h2{margin:0 0 14px;font-size:1.45rem;color:var(--blue)}
+h3{margin:0 0 6px;font-size:1.08rem}
+p{margin:0 0 14px}
+ul{margin:0 0 6px;padding-left:20px}
+li{margin-bottom:8px}
+.project{border-top:1px solid var(--line);padding:18px 0 4px}
+.project:first-of-type{border-top:none;padding-top:2px}
+.project p{color:var(--muted)}
+a{color:var(--blue)}
+.tag{display:inline-block;background:#e8f2fb;color:var(--blue);border-radius:999px;padding:2px 11px;font-size:.85rem;font-weight:600;margin:0 6px 8px 0}
+footer{color:var(--muted);padding:6px 0 44px;font-size:.95rem}
+@media(max-width:600px){section{padding:22px 18px}h1{font-size:1.9rem}}
 </style>
 </head>
 <body>
-<main>
-<h1>Kataji</h1>
-<p>Kataji is a software project workspace. We build small tools, games, and experiments, and publish the source code on GitHub.</p>
-<p>Projects: <a href="https://github.com/Kataji-Repo">github.com/Kataji-Repo</a></p>
+<header>
+  <div class="wrap">
+    <h1>Kataji</h1>
+    <p>A small open-source software workspace. We write compact tools and
+    algorithm solvers, test them, and publish the source code on GitHub so
+    anyone can read, run, and learn from them.</p>
+  </div>
+</header>
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#how">How we work</a>
+    <a href="#stack">Languages &amp; tools</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<section id="about">
+  <h2>About Kataji</h2>
+  <p>Kataji is a personal software development workspace maintained under the
+  GitHub account <a href="https://github.com/Kataji-Repo">Kataji-Repo</a>.
+  Most of what we publish is small on purpose: a single problem, solved
+  cleanly, with the code kept short enough to read in one sitting.</p>
+  <p>The recurring themes are algorithms and data handling — exact solvers
+  for classic graph problems, encoders, parsers, and small utilities that
+  turn messy input into something structured. Everything here is
+  non-commercial and published for learning and reuse; there is nothing to
+  buy and no account to create.</p>
+  <p>This page is the index to that work. Each project below links to its
+  public repository, where the README explains what the code does, how to
+  run it, and what its limits are.</p>
+</section>
+
+<section id="projects">
+  <h2>Selected open-source projects</h2>
+
+  <div class="project">
+    <h3><a href="https://github.com/Kataji-Repo/nested-json-flattener">Nested JSON Flattener</a></h3>
+    <p>A utility that flattens deeply nested JSON objects into a single-level
+    map with dotted keys, so nested API responses can be inspected, compared,
+    and loaded into flat tables without writing throwaway traversal code
+    every time.</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/Kataji-Repo/minimum-vertex-cover">Minimum Vertex Cover Solver</a></h3>
+    <p>An exact solver for the minimum vertex cover problem in Python. It
+    searches for the smallest set of vertices that touches every edge of a
+    graph, using pruning so that small and medium graphs finish quickly
+    instead of enumerating every subset.</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/Kataji-Repo/shortest-path-blitz">Shortest Path Solver</a></h3>
+    <p>A fast Python implementation for shortest-path problems on weighted
+    graphs, written to be read as much as run: the graph representation, the
+    priority queue handling, and the path reconstruction are all kept explicit
+    rather than hidden behind a library call.</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/Kataji-Repo/tiny-rle">Tiny RLE</a></h3>
+    <p>A run-length encoder and decoder in Node.js, kept deliberately tiny.
+    It is a study in how much of a compression format you can express in a
+    handful of lines while still round-tripping data correctly, including
+    runs longer than a single count byte can hold.</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/Kataji-Repo/crack-128-factorer">Crack 128 Factorer</a></h3>
+    <p>An integer factorisation experiment: given a composite number, it
+    searches for its factors and reports how the search behaves as the input
+    grows. A good example of the workspace's habit of measuring an algorithm
+    instead of only describing it.</p>
+  </div>
+
+  <div class="project">
+    <h3><a href="https://github.com/Kataji-Repo/checkers-engine">Checkers Engine</a></h3>
+    <p>A complete checkers rules engine in about 4&nbsp;KB of Python: legal
+    move generation, mandatory captures, king promotion, and game-end
+    detection, with no dependencies. It exists to show how far plain,
+    well-structured Python goes before you need a framework.</p>
+  </div>
+
+  <p>More experiments, including earlier solvers and encoders, are listed on
+  the <a href="https://github.com/Kataji-Repo?tab=repositories">Kataji-Repo
+  repositories page</a>.</p>
+</section>
+
+<section id="how">
+  <h2>How we work</h2>
+  <ul>
+    <li><strong>One problem per repository.</strong> Each project states the
+    problem it solves in its README and stays inside that scope.</li>
+    <li><strong>Tested before published.</strong> Solvers are checked against
+    brute-force answers on small inputs, and encoders are checked by
+    round-tripping their own output.</li>
+    <li><strong>Readable over clever.</strong> Short code is welcome, but not
+    at the cost of hiding how the algorithm works.</li>
+    <li><strong>Honest limits.</strong> When a solver is exact but exponential,
+    or an encoder only suits certain data, the README says so plainly.</li>
+    <li><strong>No dependencies by default.</strong> Most projects run on a
+    stock Python or Node.js install, so anyone can clone and run them
+    immediately.</li>
+  </ul>
+</section>
+
+<section id="stack">
+  <h2>Languages &amp; tools</h2>
+  <p>
+    <span class="tag">Python</span>
+    <span class="tag">JavaScript / Node.js</span>
+    <span class="tag">HTML &amp; CSS</span>
+    <span class="tag">Git &amp; GitHub</span>
+    <span class="tag">GitHub Pages</span>
+  </p>
+  <p>Python is the default for algorithm work because it keeps the focus on
+  the algorithm itself. JavaScript and Node.js cover the utilities meant to
+  sit next to web data, such as JSON handling and encoders. This site itself
+  is plain HTML and CSS with no build step, served by GitHub Pages — the
+  same keep-it-simple rule the projects follow.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Questions, corrections, and suggestions are welcome through GitHub:
+  open an issue on the relevant repository, or find us at
+  <a href="https://github.com/Kataji-Repo">github.com/Kataji-Repo</a>.</p>
+  <p>Email: <a href="mailto:fiveguin@gmail.com">fiveguin@gmail.com</a></p>
+</section>
+
 </main>
+<footer>
+  <div class="wrap">
+    <p>Kataji — open-source software workspace. Source code for every project
+    above is public on GitHub.</p>
+  </div>
+</footer>
 </body>
 </html>
