@@ -2,13 +2,13 @@
   "version": 1,
   "promos": [
     {
-      "code": "ENT1MONTH",
+      "code": "PR03DAY",
       "percent": 100,
       "bonusDays": 0,
-      "label": "Enterprise 1 bulan Rp0",
-      "expirySecond": 1798404911,
-      "proOnly": false
+      "label": "Pro 3 hari Rp0",
+      "expirySecond": 1798405650,
+      "proOnly": true
     }
   ],
-  "signature": "MEUCIQCGT76WIiBxyNTTFIVRL6zWVaF9Z0_j_V8kBUGKWTodNwIgSV84EqT0V8tEbjNE2Rj9XZJqOatAulEVonTt1cyG3Ms"
+  "signature": "MEUCIQCM3bmlk7H-hvuurJYwpXvGstMcQM1tC9BLJPFx-1_zXQIgYF_i0oow9gl0R-iiIXU2QbUheCzd6sc04q8raemzAcI"
 }
