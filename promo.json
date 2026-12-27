@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "promos": [
+    {
+      "code": "ENT1MONTH",
+      "percent": 100,
+      "bonusDays": 0,
+      "label": "Enterprise 1 bulan Rp0",
+      "expirySecond": 1798404963,
+      "proOnly": false
+    }
+  ],
+  "signature": "MEQCIAIRpZGBt3SntmbQ7KJW-QRlFfoYfY17rR669kC6nJ0lAiAX4AVz1JVwwdRlmQgjVe-TUDLcgnbbL2XKQNmC7zoiYQ"
+}
