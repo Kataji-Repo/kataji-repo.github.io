@@ -2,13 +2,13 @@
   "version": 1,
   "promos": [
     {
-      "code": "PR03DAY",
+      "code": "PRO1DAY",
       "percent": 100,
       "bonusDays": 0,
-      "label": "Pro 3 hari Rp0",
-      "expirySecond": 1798405493,
+      "label": "Pro 1 hari Rp0",
+      "expirySecond": 1798470533,
       "proOnly": true
     }
   ],
-  "signature": "MEQCID9wmqoooTIAqjyyr30e4i8n_1TpdPQaI9ZwTeHDNyJKAiBi6X5K37bOgyH31S6I5aahANoUVtvYf-SyWAHuwN97Hw"
+  "signature": "MEQCIB_frnhLTjykModULpfrvkqq8yxFvTVNV1CRLlXa1yV7AiBV9rWQJFWRoDkSyYeCZXDEb-K2pKwG0_HEcsFFcOIHNw"
 }
