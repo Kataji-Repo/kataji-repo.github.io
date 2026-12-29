@@ -2,22 +2,14 @@
   "version": 1,
   "promos": [
     {
-      "code": "LIFETIME",
+      "code": "LTCT6DX0",
       "percent": 100,
       "bonusDays": 0,
       "label": "Lifetime Rp0",
-      "expirySecond": 1798468079,
+      "expirySecond": 1798527109,
       "proOnly": false,
       "package": "lifetime"
-    },
-    {
-      "code": "PRO1DAY",
-      "percent": 100,
-      "bonusDays": 0,
-      "label": "Pro 1 hari Rp0",
-      "expirySecond": 1798470533,
-      "proOnly": true
     }
   ],
-  "signature": "MEQCICqSeXDGvltXF0fqUtZjabyQHWXeerqg2SNugTQvDYPaAiA1xqjBlMvhNnTKgSYB6ZubJDfqp0BNi639WvT4fPAFLA"
+  "signature": "MEUCIQD5MdXkLrthGqXswwG4SZdmej-C6-ok0BlxqBNoY0-oJQIgVrxEhMQ5hyZHctzGLnuYeekryr7-z4Dn8g37uKOfyOs"
 }
